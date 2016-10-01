@@ -1,6 +1,7 @@
 Welcome to the EventOrganizer wiki!
 
 
-[Site map](https://github.com/HE-Arc/EventOrganizer/wiki/Site_Map)
+[Site map](http://diogoferreira.ch/webapp-hearc/sitemap.jpg)
 
-Maquettes
+# Maquettes (html statiques)
+* [Page événement](http://diogoferreira.ch/webapp-hearc/page_events.html)
